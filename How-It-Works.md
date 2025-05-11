@@ -184,13 +184,13 @@ project/
 
 |                                |     |
 | ------------------------------ | --- |
-| ✉️ Contact 1                    |     |
-| ✉️ Contact 2                    |     |
+| ✉️ Contact 1                   |     |
+| ✉️ Contact 2                   |     |
 | 🌐 Site web                    | URL |
 | 👥 Meetup                      | URL |
 | 💼 LinkedIn                    | URL |
 | 🐘 Mastodon                    | URL |
-| ☁️ Bluesky                      | URL |
+| ☁️ Bluesky                     | URL |
 | 🐦 X/Twitter                   | URL |
 
 Description de la communauté...
